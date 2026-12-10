@@ -23,12 +23,14 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      height: 100vh;
-      overflow: hidden;
+      min-height: 100vh;
+      overflow-x: hidden;
     }
 
     .container {
       text-align: center;
+      width: 100%;
+      padding: 20px;
     }
 
     h1 {
@@ -43,6 +45,12 @@
       font-size: 1rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+
+    p:hover {
+      color: rgba(255,255,255,0.9);
     }
 
     .dot {
@@ -54,14 +62,40 @@
         opacity: 0.2;
       }
     }
+
+    #demo-video {
+      display: none;
+      border: none;
+      width: 640px;
+      height: 360px;
+      max-width: 100%;
+      margin: 24px auto 0;
+      border-radius: 8px;
+    }
   </style>
 </head>
 <body>
 
 <div class="container">
   <h1>helloSienna</h1>
-  <p>click here for demo</p><span class="dot">.</span></p>
+  <p id="demo-btn">click here for demo<span class="dot">.</span></p>
+  
+  <iframe id="demo-video" 
+          src="" 
+          allow="autoplay" 
+          allowfullscreen>
+  </iframe>
 </div>
+
+<script>
+  const btn = document.getElementById('demo-btn');
+  const video = document.getElementById('demo-video');
+
+  btn.addEventListener('click', () => {
+    video.src = "https://google.com";
+    video.style.display = 'block';
+  });
+</script>
 
 </body>
 </html>
