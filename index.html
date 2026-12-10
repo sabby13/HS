@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>helloSienna</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
 
   <style>
     * {
@@ -90,9 +90,10 @@
 <script>
   const btn = document.getElementById('demo-btn');
   const video = document.getElementById('demo-video');
+  const fileId = "18LEs60q9bPcqDf9Ycy27GoGAFpH4c4PK";
 
   btn.addEventListener('click', () => {
-    video.src = "https://google.com";
+    video.src = "https://" + "drive.google.com/file/d/" + fileId + "/preview";
     video.style.display = 'block';
   });
 </script>
